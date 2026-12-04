@@ -1,5 +1,9 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 oops commit
 =======
 another bad line
 >>>>>>> 8386c325f7fb57341c5d72e7684d08be1bd1c497
+=======
+ original line
+>>>>>>> parent of 323f447 (bad commit)
